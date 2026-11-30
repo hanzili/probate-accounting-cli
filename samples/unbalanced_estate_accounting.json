@@ -1,0 +1,22 @@
+{
+  "estateName": "Estate of Robert K. Miller (Unbalanced Test)",
+  "caseNumber": "26PR00912",
+  "stateCode": "NY",
+  "accountingPeriod": "2026-02-01 to 2026-10-31",
+  "scheduleA": [
+    { "description": "Savings Account", "ownershipType": "Probate", "appraisedValue": 300000 }
+  ],
+  "scheduleB": [
+    { "description": "Interest Earned", "amount": 5000 }
+  ],
+  "scheduleC": [],
+  "scheduleD": [
+    { "description": "Creditor Claim Paid", "status": "Paid", "amount": 25000 }
+  ],
+  "scheduleE": [
+    { "description": "Beneficiary Distribution", "amount": 50000 }
+  ],
+  "scheduleF": [
+    { "description": "Ending Estate Cash (Missing $1,250 Receipt/Entry)", "carryValue": 228750 }
+  ]
+}

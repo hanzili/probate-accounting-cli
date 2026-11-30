@@ -1,0 +1,72 @@
+{
+  "estateName": "Estate of Eleanor M. Vance",
+  "caseNumber": "26STPB04182",
+  "stateCode": "CA",
+  "accountingPeriod": "2026-01-15 to 2026-11-15",
+  "scheduleA": [
+    {
+      "description": "Primary Residence — 1420 Oakwood Terrace, Pasadena, CA",
+      "ownershipType": "Probate",
+      "appraisedValue": 850000,
+      "mortgageOrLien": 180000
+    },
+    {
+      "description": "Vanguard Individual Brokerage Account (#8821)",
+      "ownershipType": "Probate",
+      "appraisedValue": 240000,
+      "mortgageOrLien": 0
+    },
+    {
+      "description": "Chase Checking Account (#4410)",
+      "ownershipType": "Probate",
+      "appraisedValue": 60000,
+      "mortgageOrLien": 0
+    },
+    {
+      "description": "Fidelity Traditional IRA (POD Beneficiary — Non-Probate)",
+      "ownershipType": "Non-Probate",
+      "appraisedValue": 195000,
+      "mortgageOrLien": 0
+    }
+  ],
+  "scheduleB": [
+    { "date": "2026-04-01", "description": "Quarterly Stock Dividends (Vanguard)", "amount": 4800 },
+    { "date": "2026-06-15", "description": "Federal Tax Refund Check", "amount": 3200 }
+  ],
+  "scheduleC": [
+    {
+      "description": "Sale of Primary Residence (Net of $42,500 closing costs)",
+      "carryValue": 850000,
+      "saleProceeds": 910000,
+      "expensesOfSale": 42500
+    },
+    {
+      "description": "Liquidation of Corporate Bond Lot",
+      "carryValue": 50000,
+      "saleProceeds": 47200,
+      "expensesOfSale": 300
+    }
+  ],
+  "scheduleD": [
+    { "description": "Mortgage Payoff at Escrow Closing", "status": "Paid", "amount": 180000 },
+    { "description": "Funeral & Burial Expenses", "status": "Paid", "amount": 14500 },
+    { "description": "Court Filing, Probate Referee & Publication Fees", "status": "Paid", "amount": 3850 },
+    { "description": "CPA Final Form 1040 / 1041 Preparation", "status": "Pending", "amount": 2500 }
+  ],
+  "scheduleE": [
+    { "description": "Preliminary Distribution — Claire Vance (Daughter)", "amount": 100000 },
+    { "description": "Preliminary Distribution — Arthur Vance (Son)", "amount": 100000 }
+  ],
+  "scheduleF": [
+    {
+      "description": "Estate Cash Account (Chase Probate Checking)",
+      "carryValue": 584050,
+      "currentFairMarketValue": 584050
+    },
+    {
+      "description": "Remaining Vanguard Equity Positions (Carry Value)",
+      "carryValue": 190000,
+      "currentFairMarketValue": 204500
+    }
+  ]
+}

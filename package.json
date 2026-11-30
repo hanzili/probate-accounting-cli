@@ -1,0 +1,38 @@
+{
+  "name": "probate-accounting-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI & library for double-entry Fiduciary Estate Accounting (Schedules A–F validator asserting $0.00 variance) and statutory probate executor & attorney fee calculations across major statutory US states (CA §10810, FL §733.6171, NY SCPA §2307, TX §352.002, NJ, OH, MO, IA, WY, MD, NV, AR, LA, KY, AL, DE).",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "probate-acct": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "probate",
+    "fiduciary-accounting",
+    "estate-accounting",
+    "schedules-a-f",
+    "statutory-fees",
+    "executor-fee",
+    "california-10810",
+    "legal-tech",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://probate.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/probate-accounting-cli.git"
+  }
+}
